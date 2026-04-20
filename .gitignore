@@ -1,0 +1,6 @@
+# Private financial data
+/resources/*
+!/resources/.gitkeep
+
+# OS
+.DS_Store
